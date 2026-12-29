@@ -7,11 +7,12 @@ I’m a UI/UX engineer with **25 years of experience** shaping thoughtful, scala
 ## What I Bring
 
 - **25 years of UI/UX engineering and product design experience**
+- A solid AI-driven design and development experience that inludes integrating agentic workflows across the complete development lifecycle, including user research and analysis, developing task focused GitHub agents, developing AI-powered make kits for rapidly building bespoke POCs, and MCP integration to synchronize codebases straight from Figma . 
 - End-to-end ownership across research, information architecture, interaction design, visual design, prototyping, implementation, and quality
 - Strong balance between creative design thinking and production-grade engineering
 - Experience designing and building consistent, accessible experiences across web and enterprise platforms
-- Comfortable working across cross-functional product, engineering, QA, and business teams
-- Focus on usability, performance, maintainability, and measurable business outcomes
+- Comfortable working across cross-functional product, AI/Data Science, engineering, QA, and business teams
+- Focus on usability, performance, maintainability, and scalability to deliver measurable business outcomes
 
 ## Design Tools
 
