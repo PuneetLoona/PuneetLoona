@@ -2,7 +2,7 @@
 
 ## UI/UX Engineer & Product Designer
 
-I’m a profile UI/UX engineer with **25 years of experience** shaping thoughtful, scalable digital experiences. I bridge product strategy, visual design, design systems, and front-end implementation to turn complex workflows into clear, accessible, and polished products.
+I’m a UI/UX engineer with **25 years of experience** shaping thoughtful, scalable digital experiences. I bridge product strategy, visual design, design systems, and front-end implementation to turn complex workflows into clear, accessible, and polished products.
 
 ## What I Bring
 
